@@ -428,3 +428,5 @@ fieldset legend { padding: 0; margin-bottom: 18px; }
   .case-nav .next { align-items: flex-start; text-align: left; }
   .case-nav .next .h3 { font-size: 28px; }
 }
+.case-credit { margin-top: 8px; }
+.case-credit a { text-decoration: none; border-bottom: 1px solid var(--rule); }
