@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://vignette.events/</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://vignette.events/assets/img/hero.jpg</image:loc></image:image>
     <image:image><image:loc>https://vignette.events/assets/img/rituals.jpg</image:loc></image:image>
@@ -13,5 +13,28 @@
     <loc>https://vignette.events/enquire.html</loc>
     <lastmod>2026-09-29</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vignette.events/work/avalanche-summit/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://vignette.events/assets/img/reunion.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://vignette.events/work/avalanche-house/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://vignette.events/assets/img/work-avalanche-house.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://vignette.events/work/sxsw-pop-ups/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://vignette.events/work/katya-adam/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://vignette.events/assets/img/work-katya-adam.jpg</image:loc></image:image>
   </url>
 </urlset>
