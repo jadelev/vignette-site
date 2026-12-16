@@ -44,4 +44,12 @@
     <image:image><image:loc>https://vignette.events/assets/img/lake-house-wedding-hero.jpg</image:loc></image:image>
     <image:image><image:loc>https://vignette.events/assets/img/work-lake-house-wedding.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://vignette.events/work/one-small-planet/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://vignette.events/assets/img/osp-cover.jpg</image:loc></image:image>
+    <image:image><image:loc>https://vignette.events/assets/img/osp-design.jpg</image:loc></image:image>
+    <image:image><image:loc>https://vignette.events/assets/img/osp-atmosphere.jpg</image:loc></image:image>
+  </url>
 </urlset>
