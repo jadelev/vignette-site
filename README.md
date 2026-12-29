@@ -4,6 +4,7 @@ The website for Vignette, an experiential design studio: rituals, revelry & reun
 
 ## What's here
 - `index.html` — the homepage
+- `weddings/`, `brands/` — a page for each kind of client
 - `enquire.html` — the enquiry page and form (sends to hello@jadelevinson.com via FormSubmit)
 - `assets/styles.css` — all styling (colors and type are set at the top)
 - `assets/site.js` — the phone menu and the form

@@ -454,3 +454,30 @@ fieldset legend { padding: 0; margin-bottom: 18px; }
 fieldset .field-error { margin-top: 12px; }
 .field input[aria-invalid="true"] { border-bottom-color: #8a3b2a; }
 fieldset.invalid .choice span { border-color: #8a3b2a; }
+
+/* Weddings and brands: the two doors on the homepage, and their pages */
+.doors { display: grid; grid-template-columns: 1fr 1fr; width: 100%; max-width: 720px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.doors a { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 32px 12px; text-decoration: none; }
+.doors a + a { border-left: 1px solid var(--rule); }
+.offering a.name { text-decoration: none; border-bottom: 1px solid var(--tan); }
+.nav a[aria-current="page"] { border-bottom: 1px solid var(--tan); }
+.service-page .case-head .btn { margin-top: 12px; }
+.service-page .case-block .body { display: flex; flex-direction: column; gap: 20px; }
+.service-page .results { padding-bottom: 0; }
+.service-page .work-grid .work-item:nth-child(3):last-child { grid-column: 1 / -1; }
+.service-page .work-grid .work-item:nth-child(3):last-child .photo { height: 560px; }
+.service-banner { margin-top: 0; }
+.stats--3 { max-width: 900px; margin: 0 auto; column-gap: 24px; padding-top: 32px; }
+.stats--3 div { align-items: center; text-align: center; }
+
+/* Small tablets use the phone header, so the longer menu fits */
+@media (min-width: 721px) and (max-width: 1000px) {
+  .site-header { grid-template-columns: 44px 1fr 44px; }
+  .nav, .header-cta { display: none; }
+  .menu-toggle { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; background: none; border: none; padding: 0; cursor: pointer; color: var(--ink); }
+  .site-header.open .nav { display: flex; flex-direction: column; gap: 0; position: absolute; top: 100%; left: 0; right: 0; background: var(--stone); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 8px var(--pad) 16px; }
+  .site-header.open .nav a { padding: 14px 0; font-size: 12px; }
+  .site-header.open .nav-enquire { display: block; }
+}
+@media (max-width: 720px) { .service-page .work-grid .work-item:nth-child(3):last-child .photo { height: 300px; } .stats--3 strong { font-size: 28px; } .stats--3 { column-gap: 12px; } }
+.service-page .h1, .service-page .case-intro, .service-page .banner-text p { text-wrap: balance; }
