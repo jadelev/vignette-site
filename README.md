@@ -13,4 +13,4 @@ The website for Vignette, an experiential design studio: rituals, revelry & reun
 ## Quick edits
 - **Text:** open `index.html`, click the pencil icon, change the words, commit. The site updates within a minute or two.
 - **Photos:** upload a new file into `assets/img/` with the same name as the one you're replacing.
-- **Hidden sections:** Festival of Woman, Unison and the quote section carry a `hidden` attribute in `index.html`. Delete the word `hidden` to show one.
+- **Hidden sections:** SXSW, Third Wave, Festival of Woman, Unison, the quote section and the empty case study galleries carry a `hidden` attribute in `index.html` or the page under `work/`. Delete the word `hidden` to show one.
